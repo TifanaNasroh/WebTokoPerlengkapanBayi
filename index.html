@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TinyTots menyediakan perlengkapan bayi pilihan dengan desain nyaman dan kualitas terbaik.">
+  <title>TinyTots — Baby Essentials</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style12.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement-bar">
+    A little comfort for your little one
+    <span>✳</span>
+    Belanja nyaman, untuk kenyamanan baby
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container nav-container">
+
+      <a class="navbar-brand" href="#beranda">
+        <span class="brand-mark">T</span>
+        <span>
+          Tiny<span class="brand-light">Tots</span>
+          <small> BABY ESSENTIALS</small>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#beranda">Beranda</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#kategori">Kategori</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#produk">Semua Produk</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#tentang">Tentang Kami</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="nav-search" href="#produk" aria-label="Cari produk">
+            <i class="bi bi-search"></i>
+          </a>
+
+          <button class="cart-trigger"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#cartPanel">
+            <i class="bi bi-bag"></i>
+            <span>Keranjang</span>
+            <b id="cartCount">0</b>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="beranda" class="hero">
+    <div class="container">
+
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-5 hero-copy">
+
+          <div class="eyebrow">
+            <span></span> THE LITTLE THINGS MATTER
+          </div>
+
+          <h1>
+            Toko perlengkapan bayi<br>
+            <em>TinyTots</em>
+          </h1>
+
+          <p>
+            Temukan kebutuhan terbaik untuk menemani setiap langkah kecil si buah hati.
+            Dipilih dengan cermat, dibuat untuk kenyamanan.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#produk" class="btn-main">
+              Jelajahi Produk
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+            <a href="#tentang" class="btn-quiet">
+              Cerita TinyTots
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-avatars">
+              <span>♡</span>
+              <span>✳</span>
+              <span>☼</span>
+            </div>
+
+            <div>
+              <b>Little care, every day</b>
+              <small>Untuk momen tumbuh yang berharga.</small>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-lg-7">
+          <div class="hero-visual">
+
+            <div class="hero-image-main">
+              <img
+                src="beranda.png"
+                alt="Suasana hangat perlengkapan bayi">
+            </div>
+
+            <div class="hero-sticker">
+              <span>made with</span>
+              <b>♡</b>
+              <span>care</span>
+            </div>
+
+            <div class="hero-caption">
+              <span>01 / 03</span>
+              <b>Comfort for every little moment</b>
+            </div>
+
+            <div class="hero-side-note">
+              GENTLE · SIMPLE · THOUGHTFUL
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICE -->
+  <section class="service-strip">
+    <div class="container">
+
+      <div class="row g-3">
+
+        <div class="col-6 col-lg-3">
+          <div class="service-item">
+            <i class="bi bi-box-seam"></i>
+            <span>
+              <b>Carefully packed</b>
+              <small>Dikemas dengan rapi</small>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="service-item">
+            <i class="bi bi-heart"></i>
+            <span>
+              <b>Thoughtful choice</b>
+              <small>Produk pilihan</small>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="service-item">
+            <i class="bi bi-shield-check"></i>
+            <span>
+              <b>Quality first</b>
+              <small>Utamakan kualitas</small>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="service-item">
+            <i class="bi bi-chat-heart"></i>
+            <span>
+              <b>Here to help</b>
+              <small>Siap membantu</small>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- KATEGORI -->
+    <section id="kategori" class="category-section section-pad">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <div class="eyebrow">SHOP BY CATEGORY</div>
+            <h2>
+              Little needs,
+              <em>lovingly picked.</em>
+            </h2>
+          </div>
+
+          <p>
+            Semua yang dibutuhkan si kecil,<br>
+            ada dalam satu tempat.
+          </p>
+        </div>
+
+        <div class="category-grid">
+
+          <a href="#produk"
+            class="category-tile cat-one"
+            data-jump-category="Pakaian">
+            <div>
+              <span>01</span>
+              <h3>Pakaian<br>Bayi</h3>
+              <small>Soft & comfy</small>
+            </div>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <a href="#produk"
+            class="category-tile cat-two"
+            data-jump-category="Perlengkapan makan & minum">
+            <div>
+              <span>02</span>
+              <h3> Perlengkapan<br>Makan & Minum</h3>
+              <small>Little happy meals</small>
+            </div>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <a href="#produk"
+            class="category-tile cat-three"
+            data-jump-category="Perawatan Bayi">
+            <div>
+              <span>03</span>
+              <h3>Perawatan<br>Baby</h3>
+              <small>Gentle daily care</small>
+            </div>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <a href="#produk"
+            class="category-tile cat-four"
+            data-jump-category="Perlengkapan Tidur">
+            <div>
+              <span>04</span>
+              <h3>Perlengkapan<br>Tidur</h3>
+              <small>Sweet little dreams</small>
+            </div>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>.
+
+          <a href="#produk"
+   class="category-tile cat-five"
+   data-jump-category="Baby Diapers">
+  <div>
+    <span>05</span>
+    <h3>Baby<br>Diapers</h3>
+    <small>Stay dry, stay comfy</small>
+  </div>
+  <i class="bi bi-arrow-up-right"></i>
+</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk" class="product-section section-pad">
+      <div class="container">
+
+        <div class="section-top product-top">
+
+          <div>
+            <div class="eyebrow">THE LITTLE NEST EDIT</div>
+
+            <h2>
+              Temukan favorit
+              <em>si kecil.</em>
+            </h2>
+
+            <p>
+              Produk pilihan untuk menemani hari-hari penuh cerita.
+            </p>
+          </div>
+
+          <a class="view-all" href="#produk">
+            Explore all
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </div>
+
+        <div class="product-toolbar">
+
+          <div id="categoryFilters" class="category-filters"></div>
+
+          <label class="search-box">
+            <i class="bi bi-search"></i>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Cari kebutuhan si kecil..."
+              aria-label="Cari produk">
+          </label>
+
+        </div>
+
+        <div id="productGrid" class="row g-4"></div>
+
+        <p id="emptyMessage"
+          class="text-center text-muted py-5 d-none">
+          Produk tidak ditemukan. Coba kata kunci lain.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- EDITORIAL -->
+    <section class="editorial-band">
+      <div class="container">
+
+        <div class="editorial-content">
+
+          <div class="eyebrow">A NOTE FROM TinyTots</div>
+
+          <h2>
+            Because every little<br>
+            moment is <em>everything.</em>
+          </h2>
+
+          <p>
+            Kami percaya kenyamanan kecil hari ini akan menjadi kenangan indah esok hari.
+            Pilih kebutuhan si kecil dengan lebih mudah bersama TinyTots.
+          </p>
+
+          <a href="#produk" class="editorial-link">
+            Temukan pilihanmu
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+        <div class="editorial-photo">
+          <img
+            src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1000&q=85"
+            alt="Momen hangat bersama bayi">
+        </div>
+
+        <div class="editorial-number">L / N</div>
+
+      </div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section id="tentang" class="about-section section-pad">
+      <div class="container about-grid">
+
+        <div>
+          <div class="eyebrow">OUR LITTLE STORY</div>
+
+          <h2>
+            Made for little ones,<br>
+            <em>chosen by heart.</em>
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            TinyTots adalah toko perlengkapan bayi yang menghadirkan beragam kebutuhan si kecil,
+            mulai dari pakaian, perlengkapan makan, perawatan, hingga waktu tidur.
+            Kami ingin membuat pengalaman belanja kebutuhan bayi terasa lebih praktis,
+            nyaman, dan menyenangkan.
+          </p>
+
+          <a href="#kontak" class="view-all">
+            Kenali TinyTots
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="kontak">
+    <div class="container footer-main">
+
+      <div class="footer-brand">
+
+        <a class="navbar-brand" href="#beranda">
+          <span class="brand-mark">T</span>
+          <span>
+            Tiny<span class="brand-light">Tots</span>
+            <small> BABY ESSENTIALS</small>
+          </span>
+        </a>
+
+        <p>
+          Little essentials for life's<br>
+          biggest love.
+        </p>
+
+      </div>
+
+      <div>
+        <h6>EXPLORE</h6>
+        <a href="#beranda">Beranda</a>
+        <a href="#kategori">Kategori</a>
+        <a href="#produk">Semua Produk</a>
+      </div>
+
+      <div>
+        <h6>NEED HELP?</h6>
+        <a href="#kontak">Hubungi Kami</a>
+        <a href="#tentang">Tentang TinyTots</a>
+        <span>Senin–Minggu, 10.00–22.00</span>
+      </div>
+
+      <div>
+        <h6>SAY HELLO</h6>
+        <span>
+          <i class="bi bi-envelope"></i>
+          TinyTots@gmail.com
+        </span>
+        <span>
+          <i class="bi bi-instagram"></i>
+          @TinyTots.store
+        </span>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 TinyTots. All little things, with love.</span>
+      <span>Project UAS · Digital Store & Order Management</span>
+    </div>
+  </footer>
+
+  <!-- KERANJANG -->
+  <div class="offcanvas offcanvas-end cart-panel"
+    tabindex="-1"
+    id="cartPanel">
+
+    <div class="offcanvas-header">
+
+      <div>
+        <div class="eyebrow">YOUR LITTLE PICKS</div>
+        <h5 class="offcanvas-title">Keranjang Belanja</h5>
+      </div>
+
+      <button type="button"
+        class="btn-close"
+        data-bs-dismiss="offcanvas"
+        aria-label="Tutup">
+      </button>
+
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column">
+
+      <div id="cartItems" class="cart-items flex-grow-1"></div>
+
+      <div class="cart-summary">
+
+        <div class="d-flex justify-content-between mb-3">
+          <b>Subtotal</b>
+          <strong id="cartTotal">Rp0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="btn-main w-100">
+          Lanjut Pemesanan
+          <i class="bi bi-arrow-right"></i>
+        </button>
+
+        <small>
+          Biaya pengiriman akan dikonfirmasi pada proses pemesanan.
+        </small>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+      <div class="modal-content checkout-card">
+
+        <div class="modal-header">
+
+          <div>
+            <div class="eyebrow">ALMOST THERE</div>
+            <h5 class="modal-title">Lengkapi pesananmu</h5>
+          </div>
+
+          <button type="button"
+            class="btn-close"
+            data-bs-dismiss="modal">
+          </button>
+
+        </div>
+
+        <form id="checkoutForm">
+
+          <div class="modal-body">
+
+            <div class="mb-3">
+              <label class="form-label">Nama lengkap</label>
+              <input
+                class="form-control"
+                name="customer"
+                required
+                placeholder="Nama penerima">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Nomor WhatsApp</label>
+              <input
+                class="form-control"
+                name="phone"
+                required
+                pattern="[0-9+ ]{9,16}"
+                placeholder="08xxxxxxxxxx">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Alamat pengiriman</label>
+              <textarea
+                class="form-control"
+                name="address"
+                rows="3"
+                required
+                placeholder="Nama jalan, nomor rumah, kecamatan, kota"></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Metode pembayaran</label>
+
+              <select class="form-select" name="payment">
+                <option>Transfer Bank</option>
+                <option>COD (Bayar di Tempat)</option>
+                <option>E-Wallet</option>
+              </select>
+            </div>
+
+            <div class="order-preview" id="orderPreview"></div>
+
+          </div>
+
+          <div class="modal-footer">
+            <button type="submit" class="btn-main w-100">
+              Buat Pesanan
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+    <div id="liveToast" class="toast">
+
+      <div class="toast-body">
+        <i class="bi bi-check-circle-fill me-2"></i>
+        <span id="toastMessage">Produk ditambahkan.</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
